@@ -1,0 +1,10 @@
+{
+  "name": "ghdyo1-Editor",
+  "references": [
+    "ghdyo1"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
